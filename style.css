@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #eff6ff);
+    color: #1e293b;
+}
+
+h1 {
+    text-align: center;
+    background: linear-gradient(90deg, #0f172a, #2563eb);
+    color: white;
+    padding: 35px;
+    margin: 0 0 35px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+}
+
+form {
+    background: white;
+    width: 480px;
+    max-width: 90%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    animation: popUp 0.7s ease;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    font-size: 15px;
+    background: #f8fafc;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 10px rgba(37,99,235,0.4);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #0f172a, #2563eb);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.4);
+}
+
+.card {
+    background: white;
+    width: 580px;
+    max-width: 90%;
+    margin: 25px auto;
+    padding: 25px;
+    border-left: 8px solid #2563eb;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+    animation: slideUp 0.6s ease;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 9px 14px;
+    margin-right: 8px;
+    margin-top: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    background: #dbeafe;
+    color: #1e40af;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #2563eb;
+    color: white;
+    transform: scale(1.08);
+}
+
+@keyframes popUp {
+    from {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(35px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.edit-btn {
+    background: #facc15;
+    color: #1e293b;
+}
+
+.edit-btn:hover {
+    background: #eab308;
+    color: white;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
